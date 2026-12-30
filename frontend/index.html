@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DocChat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside>
+    <h1>DocChat</h1>
+    <p class="tagline">Ask your notes. Check the page.</p>
+    <label class="upload">
+      <input id="file" type="file" accept="application/pdf" multiple>
+      <span>Add PDFs</span>
+    </label>
+    <p id="status" role="status"></p>
+    <ul id="files" aria-label="Your documents"></ul>
+  </aside>
+
+  <main>
+    <section id="chat" aria-live="polite">
+      <p id="empty">Add your lecture notes or past papers, then ask a question about them.</p>
+    </section>
+    <form id="ask">
+      <input id="question" aria-label="Your question" placeholder="What is normalization?" maxlength="2000" autocomplete="off" required>
+      <button>Ask</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
